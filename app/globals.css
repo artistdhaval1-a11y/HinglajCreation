@@ -696,3 +696,9 @@ h1 { font-size:clamp(46px, 6vw, 78px); line-height:.96; margin:18px 0 24px; }
   .preview-stage{height:auto!important;min-height:0!important;}
   .preview-photo{width:min(320px,92vw);aspect-ratio:1052/1495!important;height:auto!important;}
 }
+
+
+/* Temporary order status banner */
+.order-status-banner{display:flex;align-items:center;justify-content:center;gap:9px;min-height:34px;padding:7px 14px;background:#f2e3c8;color:#713b25;text-align:center;font-size:12px;font-weight:700;letter-spacing:.02em;border-bottom:1px solid #e6d2b1}
+.order-status-dot{width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#b65a3c}
+@media(max-width:560px){.order-status-banner{font-size:11px;min-height:32px;padding:7px 10px}}
