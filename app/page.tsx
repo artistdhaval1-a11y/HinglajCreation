@@ -121,6 +121,7 @@ export default function Home() {
 
   return <>
     {addedPopup}
+    <div className="order-status-banner" role="status"><span className="order-status-dot" aria-hidden="true"></span> We are currently closed for taking orders.</div>
     <header className="nav"><div className="container nav-inner">
       <a className="logo-image" href="#"><img src="/hinglaj-logo.svg" alt="Hinglaj Creation"/></a>
       <nav className={"nav-links "+(menuOpen?"nav-links-open":"")}><a href="#shop" onClick={()=>setMenuOpen(false)}>Shop</a><a href="#customise" onClick={()=>setMenuOpen(false)}>Customise</a><a href="#how" onClick={()=>setMenuOpen(false)}>How It Works</a><a href="/myorder" onClick={()=>setMenuOpen(false)}>My Orders</a><a href="#contact" onClick={()=>setMenuOpen(false)}>Contact</a></nav>
